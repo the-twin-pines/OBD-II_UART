@@ -17,7 +17,8 @@ A board that provides a serial interface using the ELM327 command set with a veh
 Repository Contents
 -------------------
 * **/Firmware** - Example Arduino sketch
-* **/Hardware** - All Eagle design files (.brd, .sch)
+* **/Hardware** - Eagle schematic and single-board layout (.brd, .sch)
+* **/Production** - [Eagle v13 panel and reference check](Production/README.md)
 * **/Software** - Information about desktop program to use with this board. 
 
 Documentation
